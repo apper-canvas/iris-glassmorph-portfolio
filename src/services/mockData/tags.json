@@ -1,0 +1,87 @@
+[
+  {
+    "Id": 1,
+    "name": "animation",
+    "category": "skill"
+  },
+  {
+    "Id": 2,
+    "name": "interaction",
+    "category": "skill"
+  },
+  {
+    "Id": 3,
+    "name": "interactive",
+    "category": "style"
+  },
+  {
+    "Id": 4,
+    "name": "blur",
+    "category": "effect"
+  },
+  {
+    "Id": 5,
+    "name": "glass",
+    "category": "effect"
+  },
+  {
+    "Id": 6,
+    "name": "glassmorphism",
+    "category": "style"
+  },
+  {
+    "Id": 7,
+    "name": "trend",
+    "category": "general"
+  },
+  {
+    "Id": 8,
+    "name": "trendy",
+    "category": "general"
+  },
+  {
+    "Id": 9,
+    "name": "ui/design",
+    "category": "skill"
+  },
+  {
+    "Id": 10,
+    "name": "hero",
+    "category": "section"
+  },
+  {
+    "Id": 11,
+    "name": "lander",
+    "category": "type"
+  },
+  {
+    "Id": 12,
+    "name": "homepage",
+    "category": "type"
+  },
+  {
+    "Id": 13,
+    "name": "animated",
+    "category": "style"
+  },
+  {
+    "Id": 14,
+    "name": "3dtransforms",
+    "category": "effect"
+  },
+  {
+    "Id": 15,
+    "name": "timothyricks",
+    "category": "author"
+  },
+  {
+    "Id": 16,
+    "name": "anime",
+    "category": "library"
+  },
+  {
+    "Id": 17,
+    "name": "price-calculator",
+    "category": "component"
+  }
+]

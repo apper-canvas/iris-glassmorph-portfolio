@@ -1,0 +1,32 @@
+[
+  {
+    "Id": 1,
+    "title": "Glassmorphism Tutorial",
+    "description": "Learn how to build this and many other interactions on my YouTube Channel",
+    "thumbnailUrl": "/project1.jpg",
+    "liveUrl": "https://www.youtube.com/watch?v=gWVQ9pdNhl",
+    "tags": ["glassmorphism", "tutorial", "webflow", "animation"],
+    "likes": 1800,
+    "views": 60700
+  },
+  {
+    "Id": 2,
+    "title": "CMS Pricing Calculator",
+    "description": "Learn how to build a working CMS Pricing Calculator and other Javascript lessons on my Patreon",
+    "thumbnailUrl": "/project2.jpg",
+    "liveUrl": "https://www.patreon.com/timothyricks",
+    "tags": ["javascript", "calculator", "cms", "tutorial"],
+    "likes": 950,
+    "views": 25300
+  },
+  {
+    "Id": 3,
+    "title": "3D Card Animations",
+    "description": "Master perspective transforms and 3D effects in Webflow",
+    "thumbnailUrl": "/project3.jpg",
+    "liveUrl": "https://www.youtube.com/watch?v=example",
+    "tags": ["3d", "animation", "cards", "interaction"],
+    "likes": 2100,
+    "views": 45200
+  }
+]
